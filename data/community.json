@@ -1,9 +1,9 @@
 {
- "at": "2026-11-19T15:24:02Z",
+ "at": "2026-11-28T15:12:42Z",
  "key_set": true,
  "key_type": "sb_secret",
- "sent": 56,
+ "sent": 0,
  "log": [
-  "[community] mecze w bazie: 56"
+  "[community] <urlopen error [Errno -2] Name or service not known>"
  ]
 }
