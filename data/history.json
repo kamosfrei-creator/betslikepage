@@ -12172,6 +12172,7 @@
       "id": 567368,
       "market": "NOBTTS",
       "p": 0.6148,
+      "result": "lost",
       "utc": "2026-12-05T18:00:00Z"
      },
      {
@@ -12192,7 +12193,8 @@
      }
     ],
     "p": 0.0875,
-    "p1miss": 0.3622
+    "p1miss": 0.3622,
+    "result": "lost"
    },
    "c10": {
     "avg_p": 0.8051,
@@ -12205,6 +12207,7 @@
       "id": 560677,
       "market": "O15",
       "p": 0.8128,
+      "result": "won",
       "utc": "2026-12-05T20:00:00Z"
      },
      {
@@ -12253,6 +12256,7 @@
       "id": 567372,
       "market": "U25",
       "p": 0.8037,
+      "result": "lost",
       "utc": "2026-12-05T20:30:00Z"
      },
      {
@@ -12269,6 +12273,7 @@
       "id": 558814,
       "market": "O25",
       "p": 0.7969,
+      "result": "won",
       "utc": "2026-12-05T19:00:00Z"
      },
      {
@@ -12281,7 +12286,8 @@
      }
     ],
     "p": 0.1144,
-    "p1miss": 0.3913
+    "p1miss": 0.3913,
+    "result": "lost"
    },
    "c8": {
     "avg_p": 0.8075,
@@ -12294,6 +12300,7 @@
       "id": 560677,
       "market": "O15",
       "p": 0.8128,
+      "result": "won",
       "utc": "2026-12-05T20:00:00Z"
      },
      {
@@ -12342,6 +12349,7 @@
       "id": 567372,
       "market": "U25",
       "p": 0.8037,
+      "result": "lost",
       "utc": "2026-12-05T20:30:00Z"
      },
      {
@@ -12354,7 +12362,8 @@
      }
     ],
     "p": 0.1807,
-    "p1miss": 0.5254
+    "p1miss": 0.5254,
+    "result": "lost"
    },
    "range": {
     "avg_p": 0.6857,
@@ -12375,6 +12384,7 @@
       "id": 558508,
       "market": "U35",
       "p": 0.6857,
+      "result": "won",
       "utc": "2026-12-05T19:45:00Z"
      },
      {
@@ -12391,6 +12401,7 @@
       "id": 564773,
       "market": "O25",
       "p": 0.683,
+      "result": "won",
       "utc": "2026-12-05T20:00:00Z"
      }
     ],
@@ -12408,6 +12419,7 @@
       "id": 560677,
       "market": "O15",
       "p": 0.8128,
+      "result": "won",
       "utc": "2026-12-05T20:00:00Z"
      },
      {
@@ -12441,6 +12453,7 @@
       "id": 559611,
       "market": "O25",
       "p": 0.7466,
+      "result": "lost",
       "utc": "2026-12-05T19:45:00Z"
      },
      {
@@ -12465,11 +12478,13 @@
       "id": 558814,
       "market": "BTTS",
       "p": 0.7413,
+      "result": "won",
       "utc": "2026-12-05T19:00:00Z"
      }
     ],
     "p": 0.3063,
-    "p1miss": 0.728
+    "p1miss": 0.728,
+    "result": "lost"
    }
   },
   "2026-12-06": {
@@ -12508,6 +12523,7 @@
       "id": 558499,
       "market": "O15",
       "p": 0.613,
+      "result": "won",
       "utc": "2026-12-06T11:30:00Z"
      },
      {
@@ -12802,16 +12818,16 @@
   },
   "2026-12-07": {
    "bold": {
-    "avg_p": 0.595,
+    "avg_p": 0.5951,
     "exp": 2.98,
-    "fair_odds": 13.43,
+    "fair_odds": 13.41,
     "legs": [
      {
       "away": "Málaga",
       "home": "Sevilla FC",
       "id": 564769,
       "market": "1",
-      "p": 0.6198,
+      "p": 0.6195,
       "utc": "2026-12-07T20:00:00Z"
      },
      {
@@ -12819,7 +12835,7 @@
       "home": "Burgos",
       "id": 1816127083661,
       "market": "U25",
-      "p": 0.5994,
+      "p": 0.5993,
       "utc": "2026-12-07T15:15:00Z"
      },
      {
@@ -12827,40 +12843,40 @@
       "home": "Venezia FC",
       "id": 558506,
       "market": "X2",
-      "p": 0.5981,
+      "p": 0.5988,
       "utc": "2026-12-07T17:30:00Z"
-     },
-     {
-      "away": "Cagliari",
-      "home": "Fiorentina",
-      "id": 558503,
-      "market": "BTTS",
-      "p": 0.5806,
-      "utc": "2026-12-07T19:45:00Z"
      },
      {
       "away": "Moreirense",
       "home": "Alverca",
       "id": 567367,
       "market": "X2",
-      "p": 0.5772,
+      "p": 0.5798,
       "utc": "2026-12-07T20:15:00Z"
+     },
+     {
+      "away": "Cagliari",
+      "home": "Fiorentina",
+      "id": 558503,
+      "market": "X2",
+      "p": 0.5784,
+      "utc": "2026-12-07T19:45:00Z"
      }
     ],
     "p": 0.0745,
-    "p1miss": 0.3283
+    "p1miss": 0.3285
    },
    "c10": {
-    "avg_p": 0.769,
+    "avg_p": 0.7687,
     "exp": 7.69,
-    "fair_odds": 13.95,
+    "fair_odds": 13.99,
     "legs": [
      {
       "away": "Sonderjyske",
       "home": "Viborg",
       "id": 1387732130364,
       "market": "O15",
-      "p": 0.8034,
+      "p": 0.8036,
       "utc": "2026-12-07T18:00:00Z"
      },
      {
@@ -12868,7 +12884,7 @@
       "home": "Burgos",
       "id": 1816127083661,
       "market": "U35",
-      "p": 0.8019,
+      "p": 0.8018,
       "utc": "2026-12-07T15:15:00Z"
      },
      {
@@ -12876,7 +12892,7 @@
       "home": "Hibernian",
       "id": 1797554985264,
       "market": "O15",
-      "p": 0.7972,
+      "p": 0.7973,
       "utc": "2026-12-07T20:00:00Z"
      },
      {
@@ -12884,7 +12900,7 @@
       "home": "Rodez",
       "id": 1874226489303,
       "market": "O15",
-      "p": 0.7896,
+      "p": 0.7891,
       "utc": "2026-12-07T19:45:00Z"
      },
      {
@@ -12892,7 +12908,7 @@
       "home": "Fiorentina",
       "id": 558503,
       "market": "O15",
-      "p": 0.7881,
+      "p": 0.7846,
       "utc": "2026-12-07T19:45:00Z"
      },
      {
@@ -12900,7 +12916,7 @@
       "home": "Kasimpasa",
       "id": 1027864612350,
       "market": "O15",
-      "p": 0.7777,
+      "p": 0.7779,
       "utc": "2026-12-07T17:00:00Z"
      },
      {
@@ -12908,97 +12924,16 @@
       "home": "Wisla Plock",
       "id": 1037283204523,
       "market": "U35",
-      "p": 0.7518,
+      "p": 0.7512,
       "utc": "2026-12-07T18:00:00Z"
-     },
-     {
-      "away": "Las Palmas",
-      "home": "Cordoba",
-      "id": 1568186712885,
-      "market": "1X",
-      "p": 0.733,
-      "utc": "2026-12-07T17:30:00Z"
      },
      {
       "away": "Moreirense",
       "home": "Alverca",
       "id": 567367,
       "market": "1X",
-      "p": 0.7326,
+      "p": 0.7339,
       "utc": "2026-12-07T20:15:00Z"
-     },
-     {
-      "away": "Sassuolo",
-      "home": "Venezia FC",
-      "id": 558506,
-      "market": "1X",
-      "p": 0.7143,
-      "utc": "2026-12-07T17:30:00Z"
-     }
-    ],
-    "p": 0.0717,
-    "p1miss": 0.2886
-   },
-   "c8": {
-    "avg_p": 0.7803,
-    "exp": 6.24,
-    "fair_odds": 7.3,
-    "legs": [
-     {
-      "away": "Sonderjyske",
-      "home": "Viborg",
-      "id": 1387732130364,
-      "market": "O15",
-      "p": 0.8034,
-      "utc": "2026-12-07T18:00:00Z"
-     },
-     {
-      "away": "Cadiz",
-      "home": "Burgos",
-      "id": 1816127083661,
-      "market": "U35",
-      "p": 0.8019,
-      "utc": "2026-12-07T15:15:00Z"
-     },
-     {
-      "away": "Rangers",
-      "home": "Hibernian",
-      "id": 1797554985264,
-      "market": "O15",
-      "p": 0.7972,
-      "utc": "2026-12-07T20:00:00Z"
-     },
-     {
-      "away": "Reims",
-      "home": "Rodez",
-      "id": 1874226489303,
-      "market": "O15",
-      "p": 0.7896,
-      "utc": "2026-12-07T19:45:00Z"
-     },
-     {
-      "away": "Cagliari",
-      "home": "Fiorentina",
-      "id": 558503,
-      "market": "O15",
-      "p": 0.7881,
-      "utc": "2026-12-07T19:45:00Z"
-     },
-     {
-      "away": "Goztep",
-      "home": "Kasimpasa",
-      "id": 1027864612350,
-      "market": "O15",
-      "p": 0.7777,
-      "utc": "2026-12-07T17:00:00Z"
-     },
-     {
-      "away": "Slask Wroclaw",
-      "home": "Wisla Plock",
-      "id": 1037283204523,
-      "market": "U35",
-      "p": 0.7518,
-      "utc": "2026-12-07T18:00:00Z"
      },
      {
       "away": "Las Palmas",
@@ -13007,22 +12942,111 @@
       "market": "1X",
       "p": 0.733,
       "utc": "2026-12-07T17:30:00Z"
+     },
+     {
+      "away": "Sassuolo",
+      "home": "Venezia FC",
+      "id": 558506,
+      "market": "1X",
+      "p": 0.7149,
+      "utc": "2026-12-07T17:30:00Z"
      }
     ],
-    "p": 0.137,
-    "p1miss": 0.4468
+    "p": 0.0715,
+    "p1miss": 0.2881
+   },
+   "c8": {
+    "avg_p": 0.7799,
+    "exp": 6.24,
+    "fair_odds": 7.33,
+    "legs": [
+     {
+      "away": "Sonderjyske",
+      "home": "Viborg",
+      "id": 1387732130364,
+      "market": "O15",
+      "p": 0.8036,
+      "utc": "2026-12-07T18:00:00Z"
+     },
+     {
+      "away": "Cadiz",
+      "home": "Burgos",
+      "id": 1816127083661,
+      "market": "U35",
+      "p": 0.8018,
+      "utc": "2026-12-07T15:15:00Z"
+     },
+     {
+      "away": "Rangers",
+      "home": "Hibernian",
+      "id": 1797554985264,
+      "market": "O15",
+      "p": 0.7973,
+      "utc": "2026-12-07T20:00:00Z"
+     },
+     {
+      "away": "Reims",
+      "home": "Rodez",
+      "id": 1874226489303,
+      "market": "O15",
+      "p": 0.7891,
+      "utc": "2026-12-07T19:45:00Z"
+     },
+     {
+      "away": "Cagliari",
+      "home": "Fiorentina",
+      "id": 558503,
+      "market": "O15",
+      "p": 0.7846,
+      "utc": "2026-12-07T19:45:00Z"
+     },
+     {
+      "away": "Goztep",
+      "home": "Kasimpasa",
+      "id": 1027864612350,
+      "market": "O15",
+      "p": 0.7779,
+      "utc": "2026-12-07T17:00:00Z"
+     },
+     {
+      "away": "Slask Wroclaw",
+      "home": "Wisla Plock",
+      "id": 1037283204523,
+      "market": "U35",
+      "p": 0.7512,
+      "utc": "2026-12-07T18:00:00Z"
+     },
+     {
+      "away": "Moreirense",
+      "home": "Alverca",
+      "id": 567367,
+      "market": "1X",
+      "p": 0.7339,
+      "utc": "2026-12-07T20:15:00Z"
+     }
+    ],
+    "p": 0.1364,
+    "p1miss": 0.4456
    },
    "range": {
-    "avg_p": 0.6789,
+    "avg_p": 0.6792,
     "exp": 2.72,
-    "fair_odds": 4.71,
+    "fair_odds": 4.7,
     "legs": [
      {
       "away": "Cagliari",
       "home": "Fiorentina",
       "id": 558503,
       "market": "1X",
-      "p": 0.6864,
+      "p": 0.6869,
+      "utc": "2026-12-07T19:45:00Z"
+     },
+     {
+      "away": "Reims",
+      "home": "Rodez",
+      "id": 1874226489303,
+      "market": "U35",
+      "p": 0.6771,
       "utc": "2026-12-07T19:45:00Z"
      },
      {
@@ -13030,28 +13054,20 @@
       "home": "Cordoba",
       "id": 1568186712885,
       "market": "O25",
-      "p": 0.6769,
+      "p": 0.6768,
       "utc": "2026-12-07T17:30:00Z"
-     },
-     {
-      "away": "Reims",
-      "home": "Rodez",
-      "id": 1874226489303,
-      "market": "U35",
-      "p": 0.6765,
-      "utc": "2026-12-07T19:45:00Z"
      },
      {
       "away": "Cadiz",
       "home": "Burgos",
       "id": 1816127083661,
       "market": "O15",
-      "p": 0.6759,
+      "p": 0.676,
       "utc": "2026-12-07T15:15:00Z"
      }
     ],
-    "p": 0.2124,
-    "p1miss": 0.6144
+    "p": 0.2128,
+    "p1miss": 0.6149
    },
    "safe": {
     "avg_p": 0.8009,
@@ -13063,7 +13079,7 @@
       "home": "Viborg",
       "id": 1387732130364,
       "market": "O15",
-      "p": 0.8034,
+      "p": 0.8036,
       "utc": "2026-12-07T18:00:00Z"
      },
      {
@@ -13071,7 +13087,7 @@
       "home": "Burgos",
       "id": 1816127083661,
       "market": "U35",
-      "p": 0.8019,
+      "p": 0.8018,
       "utc": "2026-12-07T15:15:00Z"
      },
      {
@@ -13079,25 +13095,33 @@
       "home": "Hibernian",
       "id": 1797554985264,
       "market": "O15",
-      "p": 0.7972,
+      "p": 0.7973,
       "utc": "2026-12-07T20:00:00Z"
      }
     ],
     "p": 0.5137,
-    "p1miss": 0.8968
+    "p1miss": 0.8969
    },
    "standard": {
-    "avg_p": 0.7328,
+    "avg_p": 0.7332,
     "exp": 2.93,
-    "fair_odds": 3.47,
+    "fair_odds": 3.46,
     "legs": [
      {
       "away": "Sonderjyske",
       "home": "Viborg",
       "id": 1387732130364,
       "market": "1",
-      "p": 0.737,
+      "p": 0.7369,
       "utc": "2026-12-07T18:00:00Z"
+     },
+     {
+      "away": "Moreirense",
+      "home": "Alverca",
+      "id": 567367,
+      "market": "1X",
+      "p": 0.7339,
+      "utc": "2026-12-07T20:15:00Z"
      },
      {
       "away": "Las Palmas",
@@ -13108,24 +13132,344 @@
       "utc": "2026-12-07T17:30:00Z"
      },
      {
-      "away": "Moreirense",
-      "home": "Alverca",
-      "id": 567367,
-      "market": "1X",
-      "p": 0.7326,
-      "utc": "2026-12-07T20:15:00Z"
-     },
-     {
       "away": "Slask Wroclaw",
       "home": "Wisla Plock",
       "id": 1037283204523,
       "market": "O15",
-      "p": 0.7284,
+      "p": 0.7289,
       "utc": "2026-12-07T18:00:00Z"
      }
     ],
-    "p": 0.2883,
-    "p1miss": 0.7089
+    "p": 0.289,
+    "p1miss": 0.7096
+   }
+  },
+  "2026-12-08": {
+   "bold": {
+    "avg_p": 0.598,
+    "exp": 2.99,
+    "fair_odds": 13.1,
+    "legs": [
+     {
+      "away": "Charlton",
+      "home": "Wrexham",
+      "id": 561992,
+      "market": "1",
+      "p": 0.6199,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Wolverhampton",
+      "home": "QPR",
+      "id": 561995,
+      "market": "NOBTTS",
+      "p": 0.6118,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Sporting CP",
+      "home": "Roma",
+      "id": 575419,
+      "market": "O25",
+      "p": 0.6023,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Watford",
+      "home": "Birmingham",
+      "id": 561996,
+      "market": "NOBTTS",
+      "p": 0.5872,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Middlesbrough",
+      "home": "West Ham",
+      "id": 561989,
+      "market": "1X",
+      "p": 0.569,
+      "utc": "2026-12-08T20:00:00Z"
+     }
+    ],
+    "p": 0.0763,
+    "p1miss": 0.3334
+   },
+   "c10": {
+    "avg_p": 0.7916,
+    "exp": 7.92,
+    "fair_odds": 10.38,
+    "legs": [
+     {
+      "away": "Feyenoord",
+      "home": "Viking",
+      "id": 575414,
+      "market": "O25",
+      "p": 0.8118,
+      "utc": "2026-12-08T17:45:00Z"
+     },
+     {
+      "away": "Club Brugge",
+      "home": "Napoli",
+      "id": 575418,
+      "market": "BTTS",
+      "p": 0.8103,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Bolton",
+      "home": "Swansea",
+      "id": 561994,
+      "market": "1X",
+      "p": 0.8097,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Sabah FK",
+      "home": "Villarreal",
+      "id": 575413,
+      "market": "1X",
+      "p": 0.8066,
+      "utc": "2026-12-08T17:45:00Z"
+     },
+     {
+      "away": "PSG",
+      "home": "Aston Villa",
+      "id": 575416,
+      "market": "BTTS",
+      "p": 0.8032,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Watford",
+      "home": "Birmingham",
+      "id": 561996,
+      "market": "O15",
+      "p": 0.7986,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Norwich",
+      "home": "Blackburn",
+      "id": 561990,
+      "market": "O15",
+      "p": 0.7777,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Sheffield Utd",
+      "home": "Millwall",
+      "id": 561993,
+      "market": "U35",
+      "p": 0.7724,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "RB Leipzig",
+      "home": "Man United",
+      "id": 575420,
+      "market": "1",
+      "p": 0.7644,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Slavia Praha",
+      "home": "Bayern",
+      "id": 575417,
+      "market": "1",
+      "p": 0.7611,
+      "utc": "2026-12-08T20:00:00Z"
+     }
+    ],
+    "p": 0.0963,
+    "p1miss": 0.3506
+   },
+   "c8": {
+    "avg_p": 0.7988,
+    "exp": 6.39,
+    "fair_odds": 6.04,
+    "legs": [
+     {
+      "away": "Feyenoord",
+      "home": "Viking",
+      "id": 575414,
+      "market": "O25",
+      "p": 0.8118,
+      "utc": "2026-12-08T17:45:00Z"
+     },
+     {
+      "away": "Club Brugge",
+      "home": "Napoli",
+      "id": 575418,
+      "market": "BTTS",
+      "p": 0.8103,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Bolton",
+      "home": "Swansea",
+      "id": 561994,
+      "market": "1X",
+      "p": 0.8097,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Sabah FK",
+      "home": "Villarreal",
+      "id": 575413,
+      "market": "1X",
+      "p": 0.8066,
+      "utc": "2026-12-08T17:45:00Z"
+     },
+     {
+      "away": "PSG",
+      "home": "Aston Villa",
+      "id": 575416,
+      "market": "BTTS",
+      "p": 0.8032,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Watford",
+      "home": "Birmingham",
+      "id": 561996,
+      "market": "O15",
+      "p": 0.7986,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Norwich",
+      "home": "Blackburn",
+      "id": 561990,
+      "market": "O15",
+      "p": 0.7777,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Sheffield Utd",
+      "home": "Millwall",
+      "id": 561993,
+      "market": "U35",
+      "p": 0.7724,
+      "utc": "2026-12-08T19:45:00Z"
+     }
+    ],
+    "p": 0.1655,
+    "p1miss": 0.4997
+   },
+   "range": {
+    "avg_p": 0.6781,
+    "exp": 2.71,
+    "fair_odds": 4.73,
+    "legs": [
+     {
+      "away": "Cardiff",
+      "home": "West Brom",
+      "id": 561991,
+      "market": "NOBTTS",
+      "p": 0.6864,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Wolverhampton",
+      "home": "QPR",
+      "id": 561995,
+      "market": "1X",
+      "p": 0.6862,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Sporting CP",
+      "home": "Roma",
+      "id": 575419,
+      "market": "X2",
+      "p": 0.6807,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Watford",
+      "home": "Birmingham",
+      "id": 561996,
+      "market": "U35",
+      "p": 0.6592,
+      "utc": "2026-12-08T20:00:00Z"
+     }
+    ],
+    "p": 0.2113,
+    "p1miss": 0.613
+   },
+   "safe": {
+    "avg_p": 0.8106,
+    "exp": 2.43,
+    "fair_odds": 1.88,
+    "legs": [
+     {
+      "away": "Feyenoord",
+      "home": "Viking",
+      "id": 575414,
+      "market": "O25",
+      "p": 0.8118,
+      "utc": "2026-12-08T17:45:00Z"
+     },
+     {
+      "away": "Club Brugge",
+      "home": "Napoli",
+      "id": 575418,
+      "market": "BTTS",
+      "p": 0.8103,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Bolton",
+      "home": "Swansea",
+      "id": 561994,
+      "market": "1X",
+      "p": 0.8097,
+      "utc": "2026-12-08T19:45:00Z"
+     }
+    ],
+    "p": 0.5326,
+    "p1miss": 0.906
+   },
+   "standard": {
+    "avg_p": 0.7402,
+    "exp": 2.96,
+    "fair_odds": 3.33,
+    "legs": [
+     {
+      "away": "Galatasaray",
+      "home": "PAE AEK",
+      "id": 575421,
+      "market": "O25",
+      "p": 0.7469,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Middlesbrough",
+      "home": "West Ham",
+      "id": 561989,
+      "market": "U35",
+      "p": 0.7406,
+      "utc": "2026-12-08T20:00:00Z"
+     },
+     {
+      "away": "Bolton",
+      "home": "Swansea",
+      "id": 561994,
+      "market": "BTTS",
+      "p": 0.7392,
+      "utc": "2026-12-08T19:45:00Z"
+     },
+     {
+      "away": "Slavia Praha",
+      "home": "Bayern",
+      "id": 575417,
+      "market": "O25",
+      "p": 0.734,
+      "utc": "2026-12-08T20:00:00Z"
+     }
+    ],
+    "p": 0.3001,
+    "p1miss": 0.7216
    }
   }
  },
@@ -13430,7 +13774,7 @@
    "kind": "range",
    "market": "U25",
    "mid": 1009135212724,
-   "p": 0.5407,
+   "p": 0.5408,
    "result": null,
    "utc": "2026-12-06T17:30:00Z"
   },
@@ -14050,7 +14394,7 @@
    "home": "Kasimpasa",
    "ix": 0.2,
    "market": "O15",
-   "p": 0.7777,
+   "p": 0.7779,
    "result": null,
    "utc": "2026-12-07T17:00:00Z"
   },
@@ -14554,7 +14898,7 @@
    "home": "Wisla Plock",
    "ix": 0.2,
    "market": "U35",
-   "p": 0.7518,
+   "p": 0.7512,
    "result": null,
    "utc": "2026-12-07T18:00:00Z"
   },
@@ -14568,7 +14912,7 @@
    "kind": "range",
    "market": "1X",
    "mid": 1037283204523,
-   "p": 0.6547,
+   "p": 0.6549,
    "result": null,
    "utc": "2026-12-07T18:00:00Z"
   },
@@ -16238,7 +16582,7 @@
    "home": "Lausanne",
    "ix": -6.5,
    "market": "O25",
-   "p": 0.7784,
+   "p": 0.7779,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -16252,7 +16596,7 @@
    "kind": "range",
    "market": "BTTS",
    "mid": 1081114180569,
-   "p": 0.6131,
+   "p": 0.6129,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -16662,7 +17006,7 @@
    "ix": 5.0,
    "market": "1",
    "odds": 1.53,
-   "p": 0.6544,
+   "p": 0.6543,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -16677,7 +17021,7 @@
    "market": "1",
    "mid": 1098425821670,
    "odds": 1.53,
-   "p": 0.6544,
+   "p": 0.6543,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -19638,7 +19982,7 @@
    "home": "HamKam",
    "ix": -1.5,
    "market": "O15",
-   "p": 0.7632,
+   "p": 0.7633,
    "result": null,
    "utc": "2026-12-06T18:15:00Z"
   },
@@ -19652,7 +19996,7 @@
    "kind": "range",
    "market": "1X",
    "mid": 1239603751001,
-   "p": 0.5598,
+   "p": 0.56,
    "result": null,
    "utc": "2026-12-06T18:15:00Z"
   },
@@ -19929,7 +20273,7 @@
    "kind": "range",
    "market": "O25",
    "mid": 1258378351016,
-   "p": 0.6707,
+   "p": 0.6704,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -21294,7 +21638,7 @@
    "home": "KFUM Oslo",
    "ix": 0.8,
    "market": "O15",
-   "p": 0.8113,
+   "p": 0.8114,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -21308,7 +21652,7 @@
    "kind": "range",
    "market": "1X",
    "mid": 1326071093780,
-   "p": 0.6716,
+   "p": 0.6715,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -22533,7 +22877,7 @@
    "home": "Viborg",
    "ix": 6.4,
    "market": "O15",
-   "p": 0.8034,
+   "p": 0.8036,
    "result": null,
    "utc": "2026-12-07T18:00:00Z"
   },
@@ -22547,7 +22891,7 @@
    "kind": "range",
    "market": "U35",
    "mid": 1387732130364,
-   "p": 0.6522,
+   "p": 0.652,
    "result": null,
    "utc": "2026-12-07T18:00:00Z"
   },
@@ -22894,9 +23238,9 @@
    "competition": "NOR",
    "date": "2026-12-06",
    "home": "Kristiansund",
-   "ix": -3.7,
+   "ix": -3.6,
    "market": "X2",
-   "p": 0.8189,
+   "p": 0.8188,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -22906,11 +23250,11 @@
    "competition": "NOR",
    "date": "2026-12-06",
    "home": "Kristiansund",
-   "ix": -3.7,
+   "ix": -3.6,
    "kind": "range",
    "market": "O15",
    "mid": 1413625369574,
-   "p": 0.6558,
+   "p": 0.6562,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -23847,7 +24191,7 @@
    "home": "Horsens",
    "ix": -0.2,
    "market": "BTTS",
-   "p": 0.7007,
+   "p": 0.7006,
    "result": null,
    "utc": "2026-12-06T17:00:00Z"
   },
@@ -23861,7 +24205,7 @@
    "kind": "range",
    "market": "X2",
    "mid": 1464969044642,
-   "p": 0.6272,
+   "p": 0.6273,
    "result": null,
    "utc": "2026-12-06T17:00:00Z"
   },
@@ -24553,7 +24897,7 @@
    "ix": 5.2,
    "market": "1",
    "odds": 1.32,
-   "p": 0.6601,
+   "p": 0.66,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -24568,7 +24912,7 @@
    "market": "1",
    "mid": 1510069862583,
    "odds": 1.32,
-   "p": 0.6601,
+   "p": 0.66,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -25732,7 +26076,7 @@
    "kind": "range",
    "market": "O25",
    "mid": 1568186712885,
-   "p": 0.6769,
+   "p": 0.6768,
    "result": null,
    "utc": "2026-12-07T17:30:00Z"
   },
@@ -27803,7 +28147,7 @@
    "home": "Verona",
    "ix": -1.5,
    "market": "BTTS",
-   "p": 0.7132,
+   "p": 0.713,
    "result": null,
    "utc": "2026-12-06T16:15:00Z"
   },
@@ -27817,7 +28161,7 @@
    "kind": "range",
    "market": "X2",
    "mid": 1694216426055,
-   "p": 0.6895,
+   "p": 0.6896,
    "result": null,
    "utc": "2026-12-06T16:15:00Z"
   },
@@ -28319,7 +28663,7 @@
    "kind": "range",
    "market": "U35",
    "mid": 1719296375039,
-   "p": 0.6843,
+   "p": 0.6842,
    "result": null,
    "utc": "2026-12-06T20:00:00Z"
   },
@@ -29704,7 +30048,7 @@
    "home": "Hibernian",
    "ix": -5.8,
    "market": "O15",
-   "p": 0.7972,
+   "p": 0.7973,
    "result": null,
    "utc": "2026-12-07T20:00:00Z"
   },
@@ -29718,7 +30062,7 @@
    "kind": "range",
    "market": "U35",
    "mid": 1797554985264,
-   "p": 0.6619,
+   "p": 0.6618,
    "result": null,
    "utc": "2026-12-07T20:00:00Z"
   },
@@ -30011,7 +30355,7 @@
    "home": "Burgos",
    "ix": 3.7,
    "market": "U35",
-   "p": 0.8019,
+   "p": 0.8018,
    "result": null,
    "utc": "2026-12-07T15:15:00Z"
   },
@@ -30025,7 +30369,7 @@
    "kind": "range",
    "market": "O15",
    "mid": 1816127083661,
-   "p": 0.6759,
+   "p": 0.676,
    "result": null,
    "utc": "2026-12-07T15:15:00Z"
   },
@@ -31128,7 +31472,7 @@
    "home": "Rodez",
    "ix": -1.3,
    "market": "O15",
-   "p": 0.7896,
+   "p": 0.7891,
    "result": null,
    "utc": "2026-12-07T19:45:00Z"
   },
@@ -31142,7 +31486,7 @@
    "kind": "range",
    "market": "U35",
    "mid": 1874226489303,
-   "p": 0.6765,
+   "p": 0.6771,
    "result": null,
    "utc": "2026-12-07T19:45:00Z"
   },
@@ -31874,7 +32218,7 @@
    "home": "Trabzonspor",
    "ix": 7.4,
    "market": "O25",
-   "p": 0.7674,
+   "p": 0.7675,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -31888,7 +32232,7 @@
    "kind": "range",
    "market": "BTTS",
    "mid": 1925553183594,
-   "p": 0.507,
+   "p": 0.5073,
    "result": null,
    "utc": "2026-12-06T16:00:00Z"
   },
@@ -32982,7 +33326,7 @@
    "home": "Piast Gliwice",
    "ix": 2.8,
    "market": "1X",
-   "p": 0.752,
+   "p": 0.7522,
    "result": null,
    "utc": "2026-12-06T16:30:00Z"
   },
@@ -32996,7 +33340,7 @@
    "kind": "range",
    "market": "O25",
    "mid": 1986620595737,
-   "p": 0.6778,
+   "p": 0.678,
    "result": null,
    "utc": "2026-12-06T16:30:00Z"
   },
@@ -35605,7 +35949,8 @@
    "ix": 0.8,
    "market": "1X",
    "p": 0.7043,
-   "result": null,
+   "result": "won",
+   "score": "2:2",
    "utc": "2026-12-06T11:30:00Z"
   },
   "558499:r": {
@@ -35619,7 +35964,8 @@
    "market": "U25",
    "mid": 558499,
    "p": 0.6684,
-   "result": null,
+   "result": "lost",
+   "score": "2:2",
    "utc": "2026-12-06T11:30:00Z"
   },
   "558500": {
@@ -35630,7 +35976,7 @@
    "home": "Juventus",
    "ix": 5.4,
    "market": "O15",
-   "p": 0.7891,
+   "p": 0.7852,
    "result": null,
    "utc": "2026-12-06T17:00:00Z"
   },
@@ -35644,7 +35990,7 @@
    "kind": "range",
    "market": "U35",
    "mid": 558500,
-   "p": 0.6742,
+   "p": 0.6796,
    "result": null,
    "utc": "2026-12-06T17:00:00Z"
   },
@@ -35657,7 +36003,8 @@
    "ix": 2.6,
    "market": "BTTS",
    "p": 0.7655,
-   "result": null,
+   "result": "won",
+   "score": "4:4",
    "utc": "2026-12-05T17:00:00Z"
   },
   "558501:r": {
@@ -35671,7 +36018,8 @@
    "market": "1",
    "mid": 558501,
    "p": 0.5388,
-   "result": null,
+   "result": "lost",
+   "score": "4:4",
    "utc": "2026-12-05T17:00:00Z"
   },
   "558502": {
@@ -35710,7 +36058,7 @@
    "home": "Fiorentina",
    "ix": 1.1,
    "market": "O15",
-   "p": 0.7881,
+   "p": 0.7846,
    "result": null,
    "utc": "2026-12-07T19:45:00Z"
   },
@@ -35724,7 +36072,7 @@
    "kind": "range",
    "market": "1X",
    "mid": 558503,
-   "p": 0.6864,
+   "p": 0.6869,
    "result": null,
    "utc": "2026-12-07T19:45:00Z"
   },
@@ -35762,7 +36110,7 @@
    "home": "Milan",
    "ix": 8.1,
    "market": "BTTS",
-   "p": 0.5029,
+   "p": 0.5001,
    "result": null,
    "utc": "2026-12-06T19:45:00Z"
   },
@@ -35776,7 +36124,7 @@
    "kind": "range",
    "market": "BTTS",
    "mid": 558505,
-   "p": 0.5029,
+   "p": 0.5001,
    "result": null,
    "utc": "2026-12-06T19:45:00Z"
   },
@@ -35788,7 +36136,7 @@
    "home": "Venezia FC",
    "ix": 1.2,
    "market": "1X",
-   "p": 0.7143,
+   "p": 0.7149,
    "result": null,
    "utc": "2026-12-07T17:30:00Z"
   },
@@ -35802,7 +36150,7 @@
    "kind": "range",
    "market": "O15",
    "mid": 558506,
-   "p": 0.6485,
+   "p": 0.6446,
    "result": null,
    "utc": "2026-12-07T17:30:00Z"
   },
@@ -35815,7 +36163,8 @@
    "ix": 5.7,
    "market": "O15",
    "p": 0.7803,
-   "result": null,
+   "result": "lost",
+   "score": "0:1",
    "utc": "2026-12-05T19:45:00Z"
   },
   "558508:r": {
@@ -35829,7 +36178,8 @@
    "market": "U35",
    "mid": 558508,
    "p": 0.6857,
-   "result": null,
+   "result": "won",
+   "score": "0:1",
    "utc": "2026-12-05T19:45:00Z"
   },
   "558509": {
@@ -37857,7 +38207,7 @@
    "ix": -0.4,
    "market": "O25",
    "p": 0.7749,
-   "result": null,
+   "result": "void",
    "utc": "2026-12-06T15:45:00Z"
   },
   "558810:r": {
@@ -37871,7 +38221,7 @@
    "market": "X2",
    "mid": 558810,
    "p": 0.6273,
-   "result": null,
+   "result": "void",
    "utc": "2026-12-06T15:45:00Z"
   },
   "558811": {
@@ -37937,7 +38287,8 @@
    "ix": -0.1,
    "market": "U35",
    "p": 0.7707,
-   "result": null,
+   "result": "won",
+   "score": "0:0",
    "utc": "2026-12-05T20:00:00Z"
   },
   "558813:r": {
@@ -37951,7 +38302,8 @@
    "market": "X2",
    "mid": 558813,
    "p": 0.6508,
-   "result": null,
+   "result": "won",
+   "score": "0:0",
    "utc": "2026-12-05T20:00:00Z"
   },
   "558814": {
@@ -37963,7 +38315,8 @@
    "ix": -2.9,
    "market": "O25",
    "p": 0.7969,
-   "result": null,
+   "result": "won",
+   "score": "1:2",
    "utc": "2026-12-05T19:00:00Z"
   },
   "558814:r": {
@@ -37977,7 +38330,8 @@
    "market": "2",
    "mid": 558814,
    "p": 0.5529,
-   "result": null,
+   "result": "won",
+   "score": "1:2",
    "utc": "2026-12-05T19:00:00Z"
   },
   "558815": {
@@ -37989,7 +38343,8 @@
    "ix": 2.4,
    "market": "1X",
    "p": 0.7377,
-   "result": null,
+   "result": "won",
+   "score": "2:1",
    "utc": "2026-12-06T11:15:00Z"
   },
   "558815:r": {
@@ -38003,7 +38358,8 @@
    "market": "O25",
    "mid": 558815,
    "p": 0.6824,
-   "result": null,
+   "result": "won",
+   "score": "2:1",
    "utc": "2026-12-06T11:15:00Z"
   },
   "558816": {
@@ -38015,7 +38371,8 @@
    "ix": -7.7,
    "market": "BTTS",
    "p": 0.5951,
-   "result": null,
+   "result": "lost",
+   "score": "1:0",
    "utc": "2026-12-05T15:30:00Z"
   },
   "558816:r": {
@@ -38029,7 +38386,8 @@
    "market": "BTTS",
    "mid": 558816,
    "p": 0.5951,
-   "result": null,
+   "result": "lost",
+   "score": "1:0",
    "utc": "2026-12-05T15:30:00Z"
   },
   "558817": {
@@ -38041,7 +38399,8 @@
    "ix": -2.4,
    "market": "X2",
    "p": 0.7241,
-   "result": null,
+   "result": "won",
+   "score": "0:3",
    "utc": "2026-12-05T17:45:00Z"
   },
   "558817:r": {
@@ -38055,7 +38414,8 @@
    "market": "BTTS",
    "mid": 558817,
    "p": 0.6745,
-   "result": null,
+   "result": "lost",
+   "score": "0:3",
    "utc": "2026-12-05T17:45:00Z"
   },
   "558818": {
@@ -39727,7 +40087,8 @@
    "ix": 6.9,
    "market": "1",
    "p": 0.7776,
-   "result": null,
+   "result": "won",
+   "score": "2:1",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559604:r": {
@@ -39741,7 +40102,8 @@
    "market": "O25",
    "mid": 559604,
    "p": 0.6219,
-   "result": null,
+   "result": "won",
+   "score": "2:1",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559605": {
@@ -39753,7 +40115,8 @@
    "ix": 6.2,
    "market": "O25",
    "p": 0.7684,
-   "result": null,
+   "result": "lost",
+   "score": "0:1",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559605:r": {
@@ -39767,7 +40130,8 @@
    "market": "BTTS",
    "mid": 559605,
    "p": 0.6309,
-   "result": null,
+   "result": "lost",
+   "score": "0:1",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559606": {
@@ -39779,7 +40143,8 @@
    "ix": 5.1,
    "market": "O15",
    "p": 0.7524,
-   "result": null,
+   "result": "won",
+   "score": "1:1",
    "utc": "2026-12-05T16:15:00Z"
   },
   "559606:r": {
@@ -39793,7 +40158,8 @@
    "market": "1",
    "mid": 559606,
    "p": 0.6458,
-   "result": null,
+   "result": "lost",
+   "score": "1:1",
    "utc": "2026-12-05T16:15:00Z"
   },
   "559607": {
@@ -39804,7 +40170,7 @@
    "home": "Marseille",
    "ix": 1.2,
    "market": "O25",
-   "p": 0.7148,
+   "p": 0.7301,
    "result": null,
    "utc": "2026-12-06T19:45:00Z"
   },
@@ -39818,7 +40184,7 @@
    "kind": "range",
    "market": "1X",
    "mid": 559607,
-   "p": 0.6736,
+   "p": 0.6729,
    "result": null,
    "utc": "2026-12-06T19:45:00Z"
   },
@@ -39830,7 +40196,7 @@
    "home": "Stade Rennais",
    "ix": -1.6,
    "market": "O15",
-   "p": 0.7757,
+   "p": 0.7882,
    "result": null,
    "utc": "2026-12-06T16:15:00Z"
   },
@@ -39842,9 +40208,9 @@
    "home": "Stade Rennais",
    "ix": -1.6,
    "kind": "range",
-   "market": "BTTS",
+   "market": "U35",
    "mid": 559608,
-   "p": 0.5608,
+   "p": 0.6784,
    "result": null,
    "utc": "2026-12-06T16:15:00Z"
   },
@@ -39885,7 +40251,8 @@
    "ix": 0.9,
    "market": "1X",
    "p": 0.7169,
-   "result": null,
+   "result": "lost",
+   "score": "0:2",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559610:r": {
@@ -39899,7 +40266,8 @@
    "market": "NOBTTS",
    "mid": 559610,
    "p": 0.6276,
-   "result": null,
+   "result": "won",
+   "score": "0:2",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559611": {
@@ -39911,7 +40279,8 @@
    "ix": 6.2,
    "market": "O25",
    "p": 0.7466,
-   "result": null,
+   "result": "lost",
+   "score": "0:0",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559611:r": {
@@ -39925,7 +40294,8 @@
    "market": "BTTS",
    "mid": 559611,
    "p": 0.5548,
-   "result": null,
+   "result": "lost",
+   "score": "0:0",
    "utc": "2026-12-05T19:45:00Z"
   },
   "559612": {
@@ -43599,7 +43969,7 @@
    "home": "Tottenham",
    "ix": -0.1,
    "market": "U25",
-   "p": 0.7268,
+   "p": 0.7273,
    "result": null,
    "utc": "2026-12-06T16:30:00Z"
   },
@@ -43613,7 +43983,7 @@
    "kind": "range",
    "market": "X2",
    "mid": 560672,
-   "p": 0.6771,
+   "p": 0.6778,
    "result": null,
    "utc": "2026-12-06T16:30:00Z"
   },
@@ -43652,7 +44022,8 @@
    "ix": 3.2,
    "market": "O15",
    "p": 0.8128,
-   "result": null,
+   "result": "won",
+   "score": "1:1",
    "utc": "2026-12-05T20:00:00Z"
   },
   "560677:r": {
@@ -43666,7 +44037,8 @@
    "market": "U35",
    "mid": 560677,
    "p": 0.6414,
-   "result": null,
+   "result": "won",
+   "score": "1:1",
    "utc": "2026-12-05T20:00:00Z"
   },
   "560680": {
@@ -43678,7 +44050,8 @@
    "ix": -1.2,
    "market": "X2",
    "p": 0.7174,
-   "result": null,
+   "result": "won",
+   "score": "0:0",
    "utc": "2026-12-05T17:30:00Z"
   },
   "560680:r": {
@@ -43692,7 +44065,8 @@
    "market": "U25",
    "mid": 560680,
    "p": 0.6477,
-   "result": null,
+   "result": "won",
+   "score": "0:0",
    "utc": "2026-12-05T17:30:00Z"
   },
   "560681": {
@@ -46458,7 +46832,8 @@
    "ix": -3.2,
    "market": "X2",
    "p": 0.7822,
-   "result": null,
+   "result": "won",
+   "score": "1:1",
    "utc": "2026-12-06T12:00:00Z"
   },
   "561987:r": {
@@ -46472,8 +46847,217 @@
    "market": "NOBTTS",
    "mid": 561987,
    "p": 0.5457,
-   "result": null,
+   "result": "lost",
+   "score": "1:1",
    "utc": "2026-12-06T12:00:00Z"
+  },
+  "561989": {
+   "adjusted": false,
+   "away": "Middlesbrough",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "West Ham",
+   "ix": -1.4,
+   "market": "U35",
+   "p": 0.7406,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "561989:r": {
+   "adjusted": false,
+   "away": "Middlesbrough",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "West Ham",
+   "ix": -1.4,
+   "kind": "range",
+   "market": "1X",
+   "mid": 561989,
+   "p": 0.569,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "561990": {
+   "adjusted": false,
+   "away": "Norwich",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Blackburn",
+   "ix": -2.8,
+   "market": "O15",
+   "p": 0.7777,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561990:r": {
+   "adjusted": false,
+   "away": "Norwich",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Blackburn",
+   "ix": -2.8,
+   "kind": "range",
+   "market": "O25",
+   "mid": 561990,
+   "p": 0.5309,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561991": {
+   "adjusted": false,
+   "away": "Cardiff",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "West Brom",
+   "ix": 8.0,
+   "market": "O25",
+   "p": 0.76,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561991:r": {
+   "adjusted": false,
+   "away": "Cardiff",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "West Brom",
+   "ix": 8.0,
+   "kind": "range",
+   "market": "NOBTTS",
+   "mid": 561991,
+   "p": 0.6864,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561992": {
+   "adjusted": false,
+   "away": "Charlton",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Wrexham",
+   "ix": 5.0,
+   "market": "NOBTTS",
+   "p": 0.7573,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561992:r": {
+   "adjusted": false,
+   "away": "Charlton",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Wrexham",
+   "ix": 5.0,
+   "kind": "range",
+   "market": "1",
+   "mid": 561992,
+   "p": 0.6199,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561993": {
+   "adjusted": false,
+   "away": "Sheffield Utd",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Millwall",
+   "ix": -2.5,
+   "market": "U35",
+   "p": 0.7724,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561993:r": {
+   "adjusted": false,
+   "away": "Sheffield Utd",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Millwall",
+   "ix": -2.5,
+   "kind": "range",
+   "market": "U25",
+   "mid": 561993,
+   "p": 0.5618,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561994": {
+   "adjusted": false,
+   "away": "Bolton",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Swansea",
+   "ix": 4.7,
+   "market": "1X",
+   "p": 0.8097,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561994:r": {
+   "adjusted": false,
+   "away": "Bolton",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Swansea",
+   "ix": 4.7,
+   "kind": "range",
+   "market": "1",
+   "mid": 561994,
+   "p": 0.6568,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561995": {
+   "adjusted": false,
+   "away": "Wolverhampton",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "QPR",
+   "ix": 0.3,
+   "market": "U25",
+   "p": 0.702,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561995:r": {
+   "adjusted": false,
+   "away": "Wolverhampton",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "QPR",
+   "ix": 0.3,
+   "kind": "range",
+   "market": "1X",
+   "mid": 561995,
+   "p": 0.6862,
+   "result": null,
+   "utc": "2026-12-08T19:45:00Z"
+  },
+  "561996": {
+   "adjusted": false,
+   "away": "Watford",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Birmingham",
+   "ix": 5.8,
+   "market": "O15",
+   "p": 0.7986,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "561996:r": {
+   "adjusted": false,
+   "away": "Watford",
+   "competition": "ELC",
+   "date": "2026-12-08",
+   "home": "Birmingham",
+   "ix": 5.8,
+   "kind": "range",
+   "market": "U35",
+   "mid": 561996,
+   "p": 0.6592,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
   },
   "564685": {
    "adjusted": false,
@@ -48243,7 +48827,8 @@
    "ix": 0.0,
    "market": "U25",
    "p": 0.756,
-   "result": null,
+   "result": "won",
+   "score": "2:0",
    "utc": "2026-12-06T13:00:00Z"
   },
   "564768:r": {
@@ -48257,7 +48842,8 @@
    "market": "1X",
    "mid": 564768,
    "p": 0.6821,
-   "result": null,
+   "result": "won",
+   "score": "2:0",
    "utc": "2026-12-06T13:00:00Z"
   },
   "564769": {
@@ -48268,7 +48854,7 @@
    "home": "Sevilla FC",
    "ix": 5.0,
    "market": "NOBTTS",
-   "p": 0.6621,
+   "p": 0.6611,
    "result": null,
    "utc": "2026-12-07T20:00:00Z"
   },
@@ -48282,7 +48868,7 @@
    "kind": "range",
    "market": "NOBTTS",
    "mid": 564769,
-   "p": 0.6621,
+   "p": 0.6611,
    "result": null,
    "utc": "2026-12-07T20:00:00Z"
   },
@@ -48320,9 +48906,9 @@
    "competition": "PD",
    "date": "2026-12-06",
    "home": "Atleti",
-   "ix": 2.4,
+   "ix": 2.5,
    "market": "U35",
-   "p": 0.8143,
+   "p": 0.8127,
    "result": null,
    "utc": "2026-12-06T20:00:00Z"
   },
@@ -48332,11 +48918,11 @@
    "competition": "PD",
    "date": "2026-12-06",
    "home": "Atleti",
-   "ix": 2.4,
+   "ix": 2.5,
    "kind": "range",
    "market": "O15",
    "mid": 564771,
-   "p": 0.6618,
+   "p": 0.6638,
    "result": null,
    "utc": "2026-12-06T20:00:00Z"
   },
@@ -48349,7 +48935,8 @@
    "ix": 8.0,
    "market": "O25",
    "p": 0.683,
-   "result": null,
+   "result": "won",
+   "score": "4:1",
    "utc": "2026-12-05T20:00:00Z"
   },
   "564773:r": {
@@ -48363,7 +48950,8 @@
    "market": "O25",
    "mid": 564773,
    "p": 0.683,
-   "result": null,
+   "result": "won",
+   "score": "4:1",
    "utc": "2026-12-05T20:00:00Z"
   },
   "564774": {
@@ -48374,7 +48962,7 @@
    "home": "Getafe",
    "ix": -0.6,
    "market": "U25",
-   "p": 0.7756,
+   "p": 0.7752,
    "result": null,
    "utc": "2026-12-06T17:30:00Z"
   },
@@ -48388,7 +48976,7 @@
    "kind": "range",
    "market": "NOBTTS",
    "mid": 564774,
-   "p": 0.6848,
+   "p": 0.6844,
    "result": null,
    "utc": "2026-12-06T17:30:00Z"
   },
@@ -48427,7 +49015,8 @@
    "ix": 3.1,
    "market": "1X",
    "p": 0.7588,
-   "result": null,
+   "result": "won",
+   "score": "3:1",
    "utc": "2026-12-05T17:30:00Z"
   },
   "564776:r": {
@@ -48441,7 +49030,8 @@
    "market": "BTTS",
    "mid": 564776,
    "p": 0.6804,
-   "result": null,
+   "result": "won",
+   "score": "3:1",
    "utc": "2026-12-05T17:30:00Z"
   },
   "564855": {
@@ -50072,7 +50662,8 @@
    "ix": 1.0,
    "market": "1X",
    "p": 0.6789,
-   "result": null,
+   "result": "won",
+   "score": "2:1",
    "utc": "2026-12-05T17:30:00Z"
   },
   "565878:r": {
@@ -50086,7 +50677,8 @@
    "market": "1X",
    "mid": 565878,
    "p": 0.6789,
-   "result": null,
+   "result": "won",
+   "score": "2:1",
    "utc": "2026-12-05T17:30:00Z"
   },
   "565880": {
@@ -50095,9 +50687,9 @@
    "competition": "BL1",
    "date": "2026-12-06",
    "home": "Elversberg",
-   "ix": -0.5,
-   "market": "X2",
-   "p": 0.6481,
+   "ix": 0.0,
+   "market": "BTTS",
+   "p": 0.6528,
    "result": null,
    "utc": "2026-12-06T16:30:00Z"
   },
@@ -50107,11 +50699,11 @@
    "competition": "BL1",
    "date": "2026-12-06",
    "home": "Elversberg",
-   "ix": -0.5,
+   "ix": 0.0,
    "kind": "range",
-   "market": "X2",
+   "market": "BTTS",
    "mid": 565880,
-   "p": 0.6481,
+   "p": 0.6528,
    "result": null,
    "utc": "2026-12-06T16:30:00Z"
   },
@@ -51403,9 +51995,9 @@
    "competition": "PPL",
    "date": "2026-12-06",
    "home": "Amadora",
-   "ix": -4.1,
-   "market": "O15",
-   "p": 0.8077,
+   "ix": -4.0,
+   "market": "X2",
+   "p": 0.8074,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -51415,11 +52007,11 @@
    "competition": "PPL",
    "date": "2026-12-06",
    "home": "Amadora",
-   "ix": -4.1,
+   "ix": -4.0,
    "kind": "range",
    "market": "U35",
    "mid": 567366,
-   "p": 0.6479,
+   "p": 0.6612,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -51429,9 +52021,9 @@
    "competition": "PPL",
    "date": "2026-12-07",
    "home": "Alverca",
-   "ix": 1.6,
+   "ix": 1.5,
    "market": "1X",
-   "p": 0.7326,
+   "p": 0.7339,
    "result": null,
    "utc": "2026-12-07T20:15:00Z"
   },
@@ -51441,11 +52033,11 @@
    "competition": "PPL",
    "date": "2026-12-07",
    "home": "Alverca",
-   "ix": 1.6,
+   "ix": 1.5,
    "kind": "range",
    "market": "O15",
    "mid": 567367,
-   "p": 0.6542,
+   "p": 0.6428,
    "result": null,
    "utc": "2026-12-07T20:15:00Z"
   },
@@ -51458,7 +52050,8 @@
    "ix": -4.2,
    "market": "U35",
    "p": 0.7773,
-   "result": null,
+   "result": "lost",
+   "score": "2:2",
    "utc": "2026-12-05T18:00:00Z"
   },
   "567368:r": {
@@ -51472,7 +52065,8 @@
    "market": "NOBTTS",
    "mid": 567368,
    "p": 0.6148,
-   "result": null,
+   "result": "lost",
+   "score": "2:2",
    "utc": "2026-12-05T18:00:00Z"
   },
   "567369": {
@@ -51484,7 +52078,8 @@
    "ix": -6.5,
    "market": "O25",
    "p": 0.7793,
-   "result": null,
+   "result": "won",
+   "score": "0:4",
    "utc": "2026-12-05T15:30:00Z"
   },
   "567369:r": {
@@ -51498,7 +52093,8 @@
    "market": "BTTS",
    "mid": 567369,
    "p": 0.554,
-   "result": null,
+   "result": "lost",
+   "score": "0:4",
    "utc": "2026-12-05T15:30:00Z"
   },
   "567370": {
@@ -51509,7 +52105,7 @@
    "home": "Estoril Praia",
    "ix": -2.1,
    "market": "X2",
-   "p": 0.7659,
+   "p": 0.7671,
    "result": null,
    "utc": "2026-12-06T18:00:00Z"
   },
@@ -51523,7 +52119,7 @@
    "kind": "range",
    "market": "NOBTTS",
    "mid": 567370,
-   "p": 0.6374,
+   "p": 0.6459,
    "result": null,
    "utc": "2026-12-06T18:00:00Z"
   },
@@ -51535,7 +52131,7 @@
    "home": "Rio Ave",
    "ix": -2.6,
    "market": "U35",
-   "p": 0.7839,
+   "p": 0.7931,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -51547,9 +52143,9 @@
    "home": "Rio Ave",
    "ix": -2.6,
    "kind": "range",
-   "market": "U25",
+   "market": "O15",
    "mid": 567371,
-   "p": 0.5762,
+   "p": 0.6854,
    "result": null,
    "utc": "2026-12-06T15:30:00Z"
   },
@@ -51562,7 +52158,8 @@
    "ix": 0.9,
    "market": "U25",
    "p": 0.8037,
-   "result": null,
+   "result": "lost",
+   "score": "3:2",
    "utc": "2026-12-05T20:30:00Z"
   },
   "567372:r": {
@@ -51576,7 +52173,8 @@
    "market": "X2",
    "mid": 567372,
    "p": 0.6482,
-   "result": null,
+   "result": "lost",
+   "score": "3:2",
    "utc": "2026-12-05T20:30:00Z"
   },
   "567373": {
@@ -51587,7 +52185,7 @@
    "home": "Famalicão",
    "ix": -2.2,
    "market": "U35",
-   "p": 0.7754,
+   "p": 0.7856,
    "result": null,
    "utc": "2026-12-06T20:30:00Z"
   },
@@ -51601,7 +52199,7 @@
    "kind": "range",
    "market": "U25",
    "mid": 567373,
-   "p": 0.5656,
+   "p": 0.5783,
    "result": null,
    "utc": "2026-12-06T20:30:00Z"
   },
@@ -53056,6 +53654,212 @@
    "result": "won",
    "score": "4:1",
    "utc": "2026-11-04T20:00:00Z"
+  },
+  "575413": {
+   "adjusted": false,
+   "away": "Sabah FK",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Villarreal",
+   "ix": 4.5,
+   "market": "1X",
+   "p": 0.8066,
+   "result": null,
+   "utc": "2026-12-08T17:45:00Z"
+  },
+  "575413:r": {
+   "adjusted": false,
+   "away": "Sabah FK",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Villarreal",
+   "ix": 4.5,
+   "kind": "range",
+   "market": "1",
+   "mid": 575413,
+   "p": 0.6452,
+   "result": null,
+   "utc": "2026-12-08T17:45:00Z"
+  },
+  "575414": {
+   "adjusted": false,
+   "away": "Feyenoord",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Viking",
+   "ix": 6.5,
+   "market": "O25",
+   "p": 0.8118,
+   "result": null,
+   "utc": "2026-12-08T17:45:00Z"
+  },
+  "575414:r": {
+   "adjusted": false,
+   "away": "Feyenoord",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Viking",
+   "ix": 6.5,
+   "kind": "range",
+   "market": "BTTS",
+   "mid": 575414,
+   "p": 0.5516,
+   "result": null,
+   "utc": "2026-12-08T17:45:00Z"
+  },
+  "575415": {
+   "adjusted": false,
+   "away": "Man City",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Barça",
+   "ix": 5.4,
+   "market": "1",
+   "p": 0.7029,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575416": {
+   "adjusted": false,
+   "away": "PSG",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Aston Villa",
+   "ix": -2.0,
+   "market": "BTTS",
+   "p": 0.8032,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575416:r": {
+   "adjusted": false,
+   "away": "PSG",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Aston Villa",
+   "ix": -2.0,
+   "kind": "range",
+   "market": "2",
+   "mid": 575416,
+   "p": 0.5036,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575417": {
+   "adjusted": false,
+   "away": "Slavia Praha",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Bayern",
+   "ix": 6.5,
+   "market": "1",
+   "p": 0.7611,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575417:r": {
+   "adjusted": false,
+   "away": "Slavia Praha",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Bayern",
+   "ix": 6.5,
+   "kind": "range",
+   "market": "BTTS",
+   "mid": 575417,
+   "p": 0.524,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575418": {
+   "adjusted": false,
+   "away": "Club Brugge",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Napoli",
+   "ix": -3.0,
+   "market": "BTTS",
+   "p": 0.8103,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575418:r": {
+   "adjusted": false,
+   "away": "Club Brugge",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Napoli",
+   "ix": -3.0,
+   "kind": "range",
+   "market": "2",
+   "mid": 575418,
+   "p": 0.5658,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575419": {
+   "adjusted": false,
+   "away": "Sporting CP",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Roma",
+   "ix": -1.1,
+   "market": "X2",
+   "p": 0.6807,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575419:r": {
+   "adjusted": false,
+   "away": "Sporting CP",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Roma",
+   "ix": -1.1,
+   "kind": "range",
+   "market": "X2",
+   "mid": 575419,
+   "p": 0.6807,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575420": {
+   "adjusted": false,
+   "away": "RB Leipzig",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "Man United",
+   "ix": 6.2,
+   "market": "1",
+   "p": 0.7644,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575421": {
+   "adjusted": false,
+   "away": "Galatasaray",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "PAE AEK",
+   "ix": -2.7,
+   "market": "O25",
+   "p": 0.7469,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
+  },
+  "575421:r": {
+   "adjusted": false,
+   "away": "Galatasaray",
+   "competition": "CL",
+   "date": "2026-12-08",
+   "home": "PAE AEK",
+   "ix": -2.7,
+   "kind": "range",
+   "market": "2",
+   "mid": 575421,
+   "p": 0.5374,
+   "result": null,
+   "utc": "2026-12-08T20:00:00Z"
   }
  }
 }
